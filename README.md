@@ -1,6 +1,8 @@
 # 📈 Ticker Analysis — Power BI Dashboard
 
 Interactive Power BI dashboard tracking daily closing prices for **Apple, Microsoft, and Google** across key macro and company-specific events over the last 5 years.
+<img width="1303" height="649" alt="image" src="https://github.com/user-attachments/assets/33030f28-77d6-4001-8541-bb9fa7665c41" />
+
 
 ---
 
